@@ -271,7 +271,7 @@ Nothing
 
 ## Get in Touch
 
-- 📧 Email: [zairosoft@outlook.com](mailto:zairosoft@outlook.com)
+- 📧 Email: [info@zairosoft.com](mailto:info@zairosoft.com)
 - 💼 LinkedIn: [linkedin.com/in/zairosoft](https://www.linkedin.com/in/zairosoft)
 - 🌐 Website: [zairosoft.com](https://www.zairosoft.com)
 

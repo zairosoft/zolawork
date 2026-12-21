@@ -1,12 +1,12 @@
-# Workless
+# Zolawork
 
-Workless helps organizations reduce repetitive work through modular business capabilities.
+Zolawork helps organizations reduce repetitive work through modular business capabilities.
 
-![Workless dashboard](https://www.zairosoft.com/assets/2026/02/crm.webp "Workless dashboard")
+![Zolawork dashboard](https://www.zairosoft.com/assets/2026/02/crm.webp "Zolawork dashboard")
 
 ## What It Includes
 
-Workless runs as one NestJS application with:
+Zolawork runs as one NestJS application with:
 
 - authentication and JWT-protected routes
 - users, company memberships, roles, and permissions
@@ -44,8 +44,8 @@ The React code is rendered to static HTML on the server.
 
 Clone and install dependencies:
 
-    git clone https://github.com/zairosoft/workless.git
-    cd workless
+    git clone https://github.com/zairosoft/zolawork.git
+    cd zolawork
     npm install
 
 Create the environment file:

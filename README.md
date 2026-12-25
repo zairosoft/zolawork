@@ -269,7 +269,7 @@ Seeding applies pending migrations but does not install, enable, disable, or cha
 
 
 ## Donors and Sponsors
-[zairosoft](https://github.com/sponsors/zairosoft)
+[Zairosoft](https://github.com/sponsors/zairosoft)
 
 
 ## Get in Touch

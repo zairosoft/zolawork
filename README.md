@@ -264,9 +264,12 @@ The lifecycle API also exposes:
 
 Seeding applies pending migrations but does not install, enable, disable, or change the version of a module.
 
+## Figma Design
+[Zolawork](https://www.figma.com/design/SNfE4YC1IQuCRK2sk8rFxa/Zolawork)
+
 
 ## Donors and Sponsors
-Nothing
+[zairosoft](https://github.com/sponsors/zairosoft)
 
 
 ## Get in Touch

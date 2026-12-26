@@ -3,7 +3,7 @@ import { ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { createTypeOrmConfig } from '@/config/typeorm.config';
 import { MigrationService } from '@/database/migration.service';
-import { MIGRATION_PORT } from '@/workless/interfaces/migration.interface';
+import { MIGRATION_PORT } from '@/zolawork/interfaces/migration.interface';
 
 @Global()
 @Module({

@@ -5,8 +5,8 @@ import { EventEmitterModule } from '@nestjs/event-emitter';
 import { ThrottlerGuard, ThrottlerModule } from '@nestjs/throttler';
 import { PlatformModule } from '@app/app';
 import { loadRuntimeModules } from '@modules/modules';
-import { WorklessModule } from '@/workless/workless.module';
-import { CacheModule } from '@/workless/infrastructure/cache/cache.module';
+import { ZolaworkModule } from '@/zolawork/zolawork.module';
+import { CacheModule } from '@/zolawork/infrastructure/cache/cache.module';
 import { DatabaseModule } from '@/database/database.module';
 import { CompanyContextModule } from '@/app/providers/company-context.module';
 
@@ -40,7 +40,7 @@ const runtimeModules = loadRuntimeModules();
     DatabaseModule,
     CacheModule,
     PlatformModule,
-    WorklessModule,
+    ZolaworkModule,
     ...runtimeModules,
   ],
   providers: [

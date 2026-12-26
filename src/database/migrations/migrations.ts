@@ -1,9 +1,9 @@
-import { WorklessMigrationConstructor } from '@/workless/interfaces/migration.interface';
+import { ZolaworkMigrationConstructor } from '@/zolawork/interfaces/migration.interface';
 import { CreateModuleRegistryMigration } from '@/database/migrations/202607120001-create-module-registry.migration';
 import { CreateUsersMigration } from '@/database/migrations/202607120002-create-users.migration';
 import { CreateCompaniesMigration } from '@/database/migrations/202607120003-create-companies.migration';
 
-export const migrations: WorklessMigrationConstructor[] = [
+export const migrations: ZolaworkMigrationConstructor[] = [
   CreateModuleRegistryMigration,
   CreateUsersMigration,
   CreateCompaniesMigration,

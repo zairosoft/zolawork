@@ -1,25 +1,25 @@
 ---
 name: nestjs-expert
-description: Apply NestJS expertise to the Workless repository. Use when changing modules, providers, controllers, lifecycle wiring, TypeORM integration, tenant context, cache integration, or configuration in this NestJS monolith.
+description: Apply NestJS expertise to the Zolawork repository. Use when changing modules, providers, controllers, lifecycle wiring, TypeORM integration, tenant context, cache integration, or configuration in this NestJS monolith.
 ---
 
 # NestJS Expert
 
-Use this skill for NestJS-specific work in Workless.
+Use this skill for NestJS-specific work in Zolawork.
 
 ## Project Reality
 
-Workless is a NestJS modular monolith with:
+Zolawork is a NestJS modular monolith with:
 
 - application features under `src/app`
-- shared runtime engine under `src/workless`
+- shared runtime engine under `src/zolawork`
 - plugin modules under `src/modules`
 - `ConfigModule.forRoot(...)` in `src/app.module.ts`
 - global validation pipe in `src/main.ts`
 - TypeORM + PostgreSQL
-- optional Redis-backed cache under `src/workless/infrastructure/cache`
-- tenant scoping through `src/workless/tenant/*`
-- runtime module registry and lifecycle under `src/workless/lifecycle`, `src/workless/module`, and `src/workless/registry`
+- optional Redis-backed cache under `src/zolawork/infrastructure/cache`
+- tenant scoping through `src/zolawork/tenant/*`
+- runtime module registry and lifecycle under `src/zolawork/lifecycle`, `src/zolawork/module`, and `src/zolawork/registry`
 
 Views are server-rendered React TSX through `react-dom/server`; this is not a hydrated SPA. Passport JWT auth is active. Do not assume client-side routing or microservices.
 
@@ -28,23 +28,23 @@ Views are server-rendered React TSX through `react-dom/server`; this is not a hy
 Before structural changes, inspect in this order:
 
 1. `src/app.module.ts`
-2. `src/workless/workless.module.ts`
+2. `src/zolawork/zolawork.module.ts`
 3. `src/modules/modules.ts`
 4. target module `src/modules/<name>/module.ts` or target application feature under `src/app`
 5. related runtime files under:
-   - `src/workless/module`
-   - `src/workless/registry`
-   - `src/workless/lifecycle`
-   - `src/workless/events`
-   - `src/workless/infrastructure`
-   - `src/workless/tenant`
+   - `src/zolawork/module`
+   - `src/zolawork/registry`
+   - `src/zolawork/lifecycle`
+   - `src/zolawork/events`
+   - `src/zolawork/infrastructure`
+   - `src/zolawork/tenant`
 
-## Active Patterns In Workless
+## Active Patterns In Zolawork
 
 ### Layering
 
 - `src/app` contains application auth, users, permissions, locales, and shared views
-- `src/workless` contains the shared runtime engine
+- `src/zolawork` contains the shared runtime engine
 - `src/modules` contains optional plugin modules
 
 ### Module Wiring
@@ -64,12 +64,12 @@ Expected responsibilities:
 
 When a module participates in lifecycle management, inspect:
 
-- `src/workless/module/module.decorator.ts`
-- `src/workless/module/module.interface.ts`
-- `src/workless/module/module.explorer.ts`
-- `src/workless/registry/module.registry.ts`
-- `src/workless/lifecycle/module.lifecycle.ts`
-- `src/workless/lifecycle/module-lifecycle.runner.ts`
+- `src/zolawork/module/module.decorator.ts`
+- `src/zolawork/module/module.interface.ts`
+- `src/zolawork/module/module.explorer.ts`
+- `src/zolawork/registry/module.registry.ts`
+- `src/zolawork/lifecycle/module.lifecycle.ts`
+- `src/zolawork/lifecycle/module-lifecycle.runner.ts`
 
 Current low-risk runtime pattern:
 
@@ -90,7 +90,7 @@ Tenant flow is:
 
 Preferred cache path:
 
-- `src/workless/infrastructure/cache/*`
+- `src/zolawork/infrastructure/cache/*`
 
 Use this for new cache work:
 
@@ -101,9 +101,9 @@ Use this for new cache work:
 
 Page cache headers live under:
 
-- `src/workless/http/html-cache.interceptor.ts`
+- `src/zolawork/http/html-cache.interceptor.ts`
 
-## Workless-Specific Hazards
+## Zolawork-Specific Hazards
 
 ### Runtime vs Scaffold
 

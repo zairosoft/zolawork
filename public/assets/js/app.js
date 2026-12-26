@@ -62,8 +62,8 @@
   initializeTheme();
   syncFullscreenControls();
 
-  if (window.__worklessDropdownsInitialized) return;
-  window.__worklessDropdownsInitialized = true;
+  if (window.__zolaworkDropdownsInitialized) return;
+  window.__zolaworkDropdownsInitialized = true;
 
   const closeDropdowns = (except = null) => {
     document.querySelectorAll('details[data-dropdown][open]').forEach((dropdown) => {
@@ -77,7 +77,7 @@
 
     if (target.closest('[data-logout]')) {
       try {
-        sessionStorage.removeItem('workless_token');
+        sessionStorage.removeItem('zolawork_token');
       } catch {
         // Continue to the server-side logout redirect when storage is unavailable.
       }
@@ -136,10 +136,10 @@
   });
 })();
 (() => {
-  if (window.__worklessTooltipsInitialized) return;
-  window.__worklessTooltipsInitialized = true;
+  if (window.__zolaworkTooltipsInitialized) return;
+  window.__zolaworkTooltipsInitialized = true;
 
-  const selector = '[data-workless-tooltip]';
+  const selector = '[data-zolawork-tooltip]';
   let active = null;
   let pendingTarget = null;
   let pendingTimer = null;
@@ -152,7 +152,7 @@
   };
 
   const hasTrigger = (target, kind) =>
-    (target.dataset.worklessTooltipTrigger || 'hover focus').split(' ').includes(kind);
+    (target.dataset.zolaworkTooltipTrigger || 'hover focus').split(' ').includes(kind);
 
   const cancelPending = () => {
     clearTimeout(pendingTimer);
@@ -167,7 +167,7 @@
     const anchor = target.getBoundingClientRect();
     const width = node.offsetWidth;
     const height = node.offsetHeight;
-    const placement = target.dataset.worklessTooltipPlacement || 'top';
+    const placement = target.dataset.zolaworkTooltipPlacement || 'top';
     const [side, align] = placement.split('-');
     const gap = 10;
     let x = anchor.left + (anchor.width - width) / 2;
@@ -187,7 +187,7 @@
       else y = anchor.bottom - height;
     }
 
-    const cursorMode = target.dataset.worklessTooltipCursor;
+    const cursorMode = target.dataset.zolaworkTooltipCursor;
     if (cursor && cursorMode) {
       const followsX = cursorMode === 'both' || cursorMode === 'initial' || cursorMode === 'x';
       const followsY = cursorMode === 'both' || cursorMode === 'initial' || cursorMode === 'y';
@@ -205,10 +205,10 @@
     if (cursor && cursorMode) {
       if (side === 'top' || side === 'bottom') {
         const arrowX = cursorMode === 'y' ? anchor.left + anchor.width / 2 : cursor.x;
-        node.style.setProperty('--workless-tooltip-arrow-x', `${Math.max(8, Math.min(arrowX - left, width - 8))}px`);
+        node.style.setProperty('--zolawork-tooltip-arrow-x', `${Math.max(8, Math.min(arrowX - left, width - 8))}px`);
       } else {
         const arrowY = cursorMode === 'x' ? anchor.top + anchor.height / 2 : cursor.y;
-        node.style.setProperty('--workless-tooltip-arrow-y', `${Math.max(8, Math.min(arrowY - top, height - 8))}px`);
+        node.style.setProperty('--zolawork-tooltip-arrow-y', `${Math.max(8, Math.min(arrowY - top, height - 8))}px`);
       }
     }
   };
@@ -242,21 +242,21 @@
     if (!target.isConnected) return;
 
     const node = document.createElement('span');
-    const templateId = target.dataset.worklessTooltipTemplate;
+    const templateId = target.dataset.zolaworkTooltipTemplate;
     const template = templateId ? document.getElementById(templateId) : null;
-    node.className = 'workless-tooltip';
-    node.id = `workless-tooltip-${++nextId}`;
+    node.className = 'zolawork-tooltip';
+    node.id = `zolawork-tooltip-${++nextId}`;
     node.setAttribute('role', 'tooltip');
-    node.dataset.tone = target.dataset.worklessTooltipTone || 'default';
-    node.dataset.placement = target.dataset.worklessTooltipPlacement || 'top';
+    node.dataset.tone = target.dataset.zolaworkTooltipTone || 'default';
+    node.dataset.placement = target.dataset.zolaworkTooltipPlacement || 'top';
     node.dataset.open = 'false';
-    node.dataset.interactive = target.hasAttribute('data-workless-tooltip-interactive') ? 'true' : 'false';
-    node.style.setProperty('--workless-tooltip-duration', `${setting(target, 'worklessTooltipDuration', 150)}ms`);
+    node.dataset.interactive = target.hasAttribute('data-zolawork-tooltip-interactive') ? 'true' : 'false';
+    node.style.setProperty('--zolawork-tooltip-duration', `${setting(target, 'zolaworkTooltipDuration', 150)}ms`);
 
     if (template instanceof HTMLTemplateElement) node.append(template.content.cloneNode(true));
-    else node.textContent = target.dataset.worklessTooltip || '';
+    else node.textContent = target.dataset.zolaworkTooltip || '';
 
-    const extraClasses = target.dataset.worklessTooltipClass?.trim();
+    const extraClasses = target.dataset.zolaworkTooltipClass?.trim();
     if (extraClasses) node.classList.add(...extraClasses.split(/\s+/));
 
     document.body.append(node);
@@ -267,7 +267,7 @@
       target,
       node,
       previousDescription,
-      duration: setting(target, 'worklessTooltipDuration', 150),
+      duration: setting(target, 'zolaworkTooltipDuration', 150),
       interactive: node.dataset.interactive === 'true',
       cursor: pointer && Number.isFinite(pointer.clientX) ? { x: pointer.clientX, y: pointer.clientY } : null,
     };
@@ -292,7 +292,7 @@
       pendingTarget = null;
       pendingTimer = null;
       mount(target, pointer);
-    }, setting(target, 'worklessTooltipDelay', 0));
+    }, setting(target, 'zolaworkTooltipDelay', 0));
   };
 
   document.addEventListener('pointerover', (event) => {
@@ -333,7 +333,7 @@
 
   document.addEventListener('pointermove', (event) => {
     if (!active || !active.target.contains(event.target)) return;
-    const mode = active.target.dataset.worklessTooltipCursor;
+    const mode = active.target.dataset.zolaworkTooltipCursor;
     if (!mode || mode === 'initial') return;
     active.cursor = { x: event.clientX, y: event.clientY };
     position(active);

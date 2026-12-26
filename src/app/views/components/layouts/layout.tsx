@@ -6,7 +6,7 @@ import {
   getSidebarRailItems,
   type SidebarIcon,
 } from '@/app/views/components/layouts/common/sidebar';
-import { isRuntimeModuleEnabled } from '@/workless/registry/module-runtime-state';
+import { isRuntimeModuleEnabled } from '@/zolawork/registry/module-runtime-state';
 import { Tooltip } from '@/app/views/components/tooltips/tooltip';
 
 type SolarIconProps = {
@@ -71,14 +71,14 @@ function Sidebar({
   return (
     <>
       <label
-        htmlFor="workless-sidebar-toggle"
+        htmlFor="zolawork-sidebar-toggle"
         aria-label="Close sidebar"
         className="pointer-events-none fixed inset-0 z-20 bg-slate-900/50 opacity-0 transition-opacity peer-checked/sidebar:pointer-events-auto peer-checked/sidebar:opacity-100 md:hidden"
       />
-      <aside className="workless-main-sidebar fixed inset-y-0 left-0 z-40 w-[var(--layout-sidebar-rail-width)]">
+      <aside className="zolawork-main-sidebar fixed inset-y-0 left-0 z-40 w-[var(--layout-sidebar-rail-width)]">
         <div className="flex h-full w-full flex-col items-center border-r border-slate-150 bg-white dark:border-navy-700 dark:bg-navy-800">
-          <a href="/" className="flex pt-3" aria-label="Workless home">
-            <img className="size-10 object-contain transition-transform duration-500 ease-in-out" src="/assets/images/logo.png" alt="Workless" />
+          <a href="/" className="flex pt-3" aria-label="Zolawork home">
+            <img className="size-10 object-contain transition-transform duration-500 ease-in-out" src="/assets/images/logo.png" alt="Zolawork" />
           </a>
 
           <nav className="is-scrollbar-hidden flex grow flex-col items-center gap-3 overflow-y-auto pt-6" aria-label="Main navigation">
@@ -146,11 +146,11 @@ function Sidebar({
       </aside>
 
       {moduleMenu && (
-        <aside className="workless-sidebar-panel fixed inset-y-0 left-0 z-30 w-[calc(var(--layout-sidebar-rail-width)+var(--layout-sidebar-panel-width))]">
+        <aside className="zolawork-sidebar-panel fixed inset-y-0 left-0 z-30 w-[calc(var(--layout-sidebar-rail-width)+var(--layout-sidebar-panel-width))]">
           <div className="flex h-full w-full flex-col bg-white pl-[var(--layout-sidebar-rail-width)] dark:bg-navy-800">
             <div className="flex h-[61px] shrink-0 items-center justify-between pl-4 pr-1">
               <p className="text-xl font-medium tracking-wide text-slate-800 dark:text-navy-100">{moduleMenu.title}</p>
-              <label htmlFor="workless-sidebar-toggle" className="flex size-7 cursor-pointer items-center justify-center rounded-full text-primary transition-colors hover:bg-primary/10 xl:hidden" aria-label="Close navigation panel">
+              <label htmlFor="zolawork-sidebar-toggle" className="flex size-7 cursor-pointer items-center justify-center rounded-full text-primary transition-colors hover:bg-primary/10 xl:hidden" aria-label="Close navigation panel">
                 <AltArrowLeftBoldDuotone className="size-6" color="currentColor" size={24} style={{ display: 'block' }} aria-hidden="true" />
               </label>
             </div>
@@ -210,12 +210,12 @@ const profileMenuItemClass =
 
 function Header({ showSidebarToggle }: { showSidebarToggle: boolean }) {
   return (
-    <header className={`workless-header fixed right-0 top-0 z-20 h-[61px] border-b border-slate-150 bg-white/80 backdrop-blur-sm dark:border-navy-700 dark:bg-navy-800/80 ${showSidebarToggle ? '' : 'workless-header--without-panel'}`}>
-      <div className="workless-header-container flex h-full items-center justify-between px-[var(--layout-page-gutter)]">
+    <header className={`zolawork-header fixed right-0 top-0 z-20 h-[61px] border-b border-slate-150 bg-white/80 backdrop-blur-sm dark:border-navy-700 dark:bg-navy-800/80 ${showSidebarToggle ? '' : 'zolawork-header--without-panel'}`}>
+      <div className="zolawork-header-container flex h-full items-center justify-between px-[var(--layout-page-gutter)]">
         <div className="flex min-w-0 items-center gap-3">
           {showSidebarToggle && (
             <div className="flex items-center">
-              <label htmlFor="workless-sidebar-toggle" className="workless-menu-toggle ml-0.5 flex size-7 cursor-pointer flex-col justify-center gap-1.5 text-primary outline-hidden" aria-label="Toggle sidebar">
+              <label htmlFor="zolawork-sidebar-toggle" className="zolawork-menu-toggle ml-0.5 flex size-7 cursor-pointer flex-col justify-center gap-1.5 text-primary outline-hidden" aria-label="Toggle sidebar">
                 <span />
                 <span />
                 <span />
@@ -378,7 +378,7 @@ function Header({ showSidebarToggle }: { showSidebarToggle: boolean }) {
 }
 
 export function renderMainLayoutView(options: MainLayoutOptions = {}): string {
-  const title = options.title ?? 'Workless';
+  const title = options.title ?? 'Zolawork';
   const includeSidebar = options.includeSidebar !== false;
   const moduleMenu = includeSidebar ? resolveModuleMenu(options.activePath) : null;
   const hasSidebarPanel = moduleMenu !== null;
@@ -397,16 +397,16 @@ export function renderMainLayoutView(options: MainLayoutOptions = {}): string {
       <div className="min-h-100vh flex grow bg-slate-50 dark:bg-navy-900">
         {includeSidebar && (
           <>
-            <input id="workless-sidebar-toggle" type="checkbox" className="peer/sidebar sr-only" />
+            <input id="zolawork-sidebar-toggle" type="checkbox" className="peer/sidebar sr-only" />
             <Sidebar activePath={options.activePath} moduleMenu={moduleMenu} />
             <Header showSidebarToggle={hasSidebarPanel} />
           </>
         )}
         <div className={includeSidebar
-          ? `workless-main-content mt-[60px] flex min-h-[calc(100vh-60px)] min-w-0 flex-1 flex-col ${hasSidebarPanel ? '' : 'workless-main-content--without-panel'}`
+          ? `zolawork-main-content mt-[60px] flex min-h-[calc(100vh-60px)] min-w-0 flex-1 flex-col ${hasSidebarPanel ? '' : 'zolawork-main-content--without-panel'}`
           : 'flex min-h-100vh w-full min-w-0 flex-col'}>
           <main className="grid w-full min-w-0 flex-1 place-content-start pb-8">
-            <div className={`${includeSidebar ? 'workless-main-container' : ''} w-full px-[var(--layout-page-gutter)]`}>
+            <div className={`${includeSidebar ? 'zolawork-main-container' : ''} w-full px-[var(--layout-page-gutter)]`}>
               <div className="flex items-center gap-4 py-5 lg:py-6">
                 <h1 className="text-xl font-medium text-slate-800 dark:text-navy-50 lg:text-2xl">{title}</h1>
               </div>

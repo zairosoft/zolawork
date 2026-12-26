@@ -1,15 +1,15 @@
 ---
 name: qa-testing
-description: Validate Workless changes in a realistic way. Use when reviewing builds, checking config correctness, verifying active module wiring, or planning tests in this NestJS monolith where automated coverage is still limited.
+description: Validate Zolawork changes in a realistic way. Use when reviewing builds, checking config correctness, verifying active module wiring, or planning tests in this NestJS monolith where automated coverage is still limited.
 ---
 
 # QA Testing
 
-Use this skill when a task is about validation, testing, review confidence, or release-readiness in Workless.
+Use this skill when a task is about validation, testing, review confidence, or release-readiness in Zolawork.
 
 ## Project Reality
 
-Workless does not yet have a mature automated test suite.
+Zolawork does not yet have a mature automated test suite.
 
 Current verification reality:
 

@@ -1,6 +1,6 @@
-# Workless Codex Rules
+# Zolawork Codex Rules
 
-Use these rules when operating in the `workless` repository.
+Use these rules when operating in the `zolawork` repository.
 
 ## Read Order
 
@@ -8,7 +8,7 @@ Before substantial work:
 
 1. read the root `ARCHITECTURE.md`
 2. inspect the active implementation under `src/`
-3. read `src/app.module.ts`, `src/workless/workless.module.ts`, and `src/modules/modules.ts` when changing structure or wiring
+3. read `src/app.module.ts`, `src/zolawork/zolawork.module.ts`, and `src/modules/modules.ts` when changing structure or wiring
 4. load only the smallest relevant skill from `.agents/skills/`
 
 The active source code wins when documentation and implementation disagree.
@@ -16,13 +16,13 @@ The active source code wins when documentation and implementation disagree.
 ## Repository Structure
 
 - application features live under `src/app`
-- shared runtime behavior lives under `src/workless`
+- shared runtime behavior lives under `src/zolawork`
 - database migrations and seeders live under `src/database`
 - installable modules live under `src/modules`
 - shared application contracts live under `src/app/interfaces`
 - module-owned contracts live under `src/modules/<module>/interfaces`
-- tenant request context lives under `src/workless/tenant`
-- cache infrastructure lives under `src/workless/infrastructure/cache`
+- tenant request context lives under `src/zolawork/tenant`
+- cache infrastructure lives under `src/zolawork/infrastructure/cache`
 
 ## Coding Rules
 

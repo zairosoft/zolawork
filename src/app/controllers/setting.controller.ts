@@ -1,7 +1,7 @@
 import { Controller, Get, Header, Res } from '@nestjs/common';
 import type { Response } from 'express';
 import { renderSettingsPage } from '@/app/views/settings/settings.page';
-import { Public } from '@/workless/jwt/public.decorator';
+import { Public } from '@/zolawork/jwt/public.decorator';
 
 @Controller('settings')
 export class SettingsController {

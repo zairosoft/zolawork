@@ -1,7 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 
 /**
- * Workless — Tailwind Theme Configuration
+ * Zolawork — Tailwind Theme Configuration
  *
  */
 const path = require('path');

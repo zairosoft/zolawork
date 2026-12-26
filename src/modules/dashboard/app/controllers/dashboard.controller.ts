@@ -1,5 +1,5 @@
 import { Controller, Get, Header } from '@nestjs/common';
-import { Public } from '@/workless/jwt/public.decorator';
+import { Public } from '@/zolawork/jwt/public.decorator';
 import { renderDashboardPage } from '@modules/dashboard/app/views/dashboard.page';
 
 @Public()

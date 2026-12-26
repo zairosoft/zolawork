@@ -157,7 +157,7 @@ export const renderRegisterPage = createView<RegisterPageOptions>(
                   </details>
                 </div>
                 <div className="text-center">
-                  <img src="/assets/images/logo.png" alt="Workless" className="mx-auto object-contain" width="100" />
+                  <img src="/assets/images/logo.png" alt="Zolawork" className="mx-auto object-contain" width="100" />
                   <div className="mt-4">
                     <h2 className="text-2xl font-semibold text-slate-600 dark:text-navy-100" style={{ marginBottom: "1.5rem" }}>{t("auth.register.heading")}</h2>
                     <p className="text-slate-400 dark:text-navy-300">{t("auth.register.subheading")}</p>

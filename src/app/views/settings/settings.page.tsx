@@ -59,7 +59,7 @@ function ToggleSetting({ name, title, description, defaultChecked = false }: { n
 
 const settingsScript = `
   (() => {
-    const storageKey = 'workless_settings';
+    const storageKey = 'zolawork_settings';
 
     const initializeSettings = () => {
       const form = document.querySelector('[data-settings-form]');
@@ -154,7 +154,7 @@ export function renderSettingsPage(): string {
           </aside>
 
           <div className="min-w-0 space-y-5">
-            <SettingsSection id="general" title="General" description="Set the language, timezone, and date format used in Workless." icon={GlobalBoldDuotone}>
+            <SettingsSection id="general" title="General" description="Set the language, timezone, and date format used in Zolawork." icon={GlobalBoldDuotone}>
               <div className="grid gap-5 sm:grid-cols-2">
                 <label className="block">
                   <span className="font-medium text-slate-700 dark:text-navy-100">Language</span>
@@ -197,7 +197,7 @@ export function renderSettingsPage(): string {
             <SettingsSection id="notifications" title="Notifications" description="Control which updates you want to receive." icon={BellBoldDuotone}>
               <div className="divide-y divide-slate-200 dark:divide-navy-500">
                 <ToggleSetting name="emailNotifications" title="Email notifications" description="Receive important activity summaries by email." defaultChecked />
-                <ToggleSetting name="browserNotifications" title="Browser notifications" description="Show real-time alerts while Workless is open." defaultChecked />
+                <ToggleSetting name="browserNotifications" title="Browser notifications" description="Show real-time alerts while Zolawork is open." defaultChecked />
                 <ToggleSetting name="moduleUpdates" title="Module updates" description="Notify me when installed modules have updates." defaultChecked />
               </div>
             </SettingsSection>

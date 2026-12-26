@@ -43,13 +43,13 @@ ENV NODE_ENV=production \
 
 WORKDIR /usr/src/app
 
-RUN groupadd --system --gid 10001 workless \
-  && useradd --system --uid 10001 --gid workless --create-home workless
+RUN groupadd --system --gid 10001 zolawork \
+  && useradd --system --uid 10001 --gid zolawork --create-home zolawork
 
-COPY --from=production-dependencies --chown=workless:workless /usr/src/app/node_modules ./node_modules
-COPY --from=build --chown=workless:workless /usr/src/app/dist ./dist
-COPY --from=build --chown=workless:workless /usr/src/app/public ./public
-USER workless
+COPY --from=production-dependencies --chown=zolawork:zolawork /usr/src/app/node_modules ./node_modules
+COPY --from=build --chown=zolawork:zolawork /usr/src/app/dist ./dist
+COPY --from=build --chown=zolawork:zolawork /usr/src/app/public ./public
+USER zolawork
 
 EXPOSE 3000
 

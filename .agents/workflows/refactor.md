@@ -1,10 +1,10 @@
 ---
-description: Refactor Workless incrementally while preserving active behavior
+description: Refactor Zolawork incrementally while preserving active behavior
 ---
 
 # Refactor
 
-Use this workflow to refactor Workless incrementally.
+Use this workflow to refactor Zolawork incrementally.
 
 ## Guardrails
 

@@ -1,5 +1,5 @@
 ---
-description: Migrate Workless frameworks, dependencies, architecture, or code contracts; database schema changes use db-migrate.md
+description: Migrate Zolawork frameworks, dependencies, architecture, or code contracts; database schema changes use db-migrate.md
 ---
 
 # Technology Migration Workflow
@@ -8,10 +8,10 @@ Use this workflow for framework upgrades, dependency replacements, architecture 
 
 Do not use it for PostgreSQL schema history. Use `db-migrate.md` for database migrations and `db-schema.md` for schema design.
 
-## Active Workless Boundaries
+## Active Zolawork Boundaries
 
 - application/platform code: `src/app`
-- shared runtime, interfaces, tenant context, events, cache, registry, and lifecycle: `src/workless`
+- shared runtime, interfaces, tenant context, events, cache, registry, and lifecycle: `src/zolawork`
 - plugin modules: `src/modules`
 - database runtime, migrations, and seeders: `src/database`
 - runtime module list: `src/modules/modules.ts`
@@ -56,11 +56,11 @@ Prefer stages that leave the repository coherent:
 
 Avoid mixing unrelated framework, schema, UI, and cleanup work in one change.
 
-## Workless Invariants
+## Zolawork Invariants
 
 - `src/app` must not depend on plugin implementations.
 - Plugin modules must not import application services directly.
-- Shared contracts belong under `src/workless/interfaces`.
+- Shared contracts belong under `src/zolawork/interfaces`.
 - Controllers stay thin; services orchestrate; repositories own persistence; policies own authorization.
 - Runtime module loading must continue to tolerate absent plugin directories.
 - Tenant-aware queries and cache keys must retain tenant scope.

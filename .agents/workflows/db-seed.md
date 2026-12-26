@@ -1,5 +1,5 @@
 ---
-description: Create and run Workless database and module seeders safely and idempotently
+description: Create and run Zolawork database and module seeders safely and idempotently
 ---
 
 # Database Seeding Workflow
@@ -11,7 +11,7 @@ Use this workflow for development samples, bootstrap records, demonstrations, an
 | Seeder type | Contract | Registration | Resolution |
 | --- | --- | --- | --- |
 | Database | `src/database/seeders/seeder.interface.ts` | `src/database/seeders/seeders.ts` | instantiated explicitly |
-| Module | `src/workless/lifecycle/module-seeder.interface.ts` | `@SystemModule({ seeders })` and Nest providers | resolved through `ModuleRef` |
+| Module | `src/zolawork/lifecycle/module-seeder.interface.ts` | `@SystemModule({ seeders })` and Nest providers | resolved through `ModuleRef` |
 
 Database seeders receive a TypeORM `DataSource`. Module seeders receive their dependencies through Nest dependency injection.
 

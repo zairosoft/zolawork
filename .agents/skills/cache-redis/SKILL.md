@@ -1,23 +1,23 @@
 ---
 name: cache-redis
-description: Maintain Redis and in-memory data caching in Workless, including company-scoped keys, shared platform keys, TTLs, and invalidation.
+description: Maintain Redis and in-memory data caching in Zolawork, including company-scoped keys, shared platform keys, TTLs, and invalidation.
 ---
 
-# Workless Redis Cache
+# Zolawork Redis Cache
 
 Use this skill when changing Redis configuration, cache keys, TTLs, invalidation,
-or cache usage in a Workless service.
+or cache usage in a Zolawork service.
 
 ## Current Architecture
 
 The active cache implementation is under:
 
-- `src/workless/infrastructure/cache/cache.module.ts`
-- `src/workless/infrastructure/cache/cache.interface.ts`
-- `src/workless/infrastructure/cache/cache.service.ts`
-- `src/workless/infrastructure/cache/cache.store.ts`
-- `src/workless/infrastructure/cache/redis.provider.ts`
-- `src/workless/infrastructure/cache/company-cache.service.ts`
+- `src/zolawork/infrastructure/cache/cache.module.ts`
+- `src/zolawork/infrastructure/cache/cache.interface.ts`
+- `src/zolawork/infrastructure/cache/cache.service.ts`
+- `src/zolawork/infrastructure/cache/cache.store.ts`
+- `src/zolawork/infrastructure/cache/redis.provider.ts`
+- `src/zolawork/infrastructure/cache/company-cache.service.ts`
 
 `CacheModule` is global and is imported by `src/app.module.ts`.
 
@@ -62,10 +62,10 @@ await this.cache.remember(
 `CacheService` always adds the physical Redis prefix:
 
 ```text
-workless:data:<logical-key>
+zolawork:data:<logical-key>
 ```
 
-Do not add `workless:data:` yourself.
+Do not add `zolawork:data:` yourself.
 
 ### Company-owned data
 
@@ -85,7 +85,7 @@ The service reads the current `companyId`, validates it as a UUID, canonicalizes
 the JSON query, and creates a key shaped like:
 
 ```text
-workless:data:company:<companyId>:table:<table>:v:<generation-hash>:<query-hash>
+zolawork:data:company:<companyId>:table:<table>:v:<generation-hash>:<query-hash>
 ```
 
 `table` is a logical cache namespace, not an SQL query. It must match:

@@ -1,7 +1,7 @@
 {
   "common": {
     "brand": {
-      "workless": "Workless"
+      "zolawork": "Zolawork"
     },
     "language": {
       "english": "English",
@@ -43,7 +43,7 @@
       }
     },
     "register": {
-      "pageTitle": "Workless - สมัครสมาชิก",
+      "pageTitle": "Zolawork - สมัครสมาชิก",
       "heading": "สร้างบัญชีใหม่",
       "subheading": "กรุณากรอกข้อมูลเพื่อสมัครสมาชิก",
       "nameLabel": "ชื่อ-นามสกุล:",

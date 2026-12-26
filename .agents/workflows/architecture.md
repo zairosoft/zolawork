@@ -1,10 +1,10 @@
 ---
-description: Review or document Workless architecture from the active codebase
+description: Review or document Zolawork architecture from the active codebase
 ---
 
 # Architecture
 
-Use this workflow to inspect or explain Workless architecture without drifting into generic diagrams.
+Use this workflow to inspect or explain Zolawork architecture without drifting into generic diagrams.
 
 ## Guardrails
 

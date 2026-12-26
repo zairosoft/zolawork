@@ -11,7 +11,7 @@ import { renderMainLayoutView } from '@/app/views/components/layouts/layout';
 ## Main Application Layout
 
 Use `renderMainLayoutView` when rendering a page inside the authenticated
-Workless application.
+Zolawork application.
 
 ```tsx
 export function renderUsersPage() {

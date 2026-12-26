@@ -11,8 +11,8 @@ import {
   COMPANY_CONTEXT,
   CompanyContextPort,
 } from '@/app/interfaces/company-context.interface';
-import { HTML_CACHE_METADATA, HtmlCacheOptions } from '@/workless/http/html-cache.decorator';
-import { MODULE_ENABLED_METADATA } from '@/workless/module/module-enabled.decorator';
+import { HTML_CACHE_METADATA, HtmlCacheOptions } from '@/zolawork/http/html-cache.decorator';
+import { MODULE_ENABLED_METADATA } from '@/zolawork/module/module-enabled.decorator';
 
 @Injectable()
 export class HtmlCacheInterceptor implements NestInterceptor {

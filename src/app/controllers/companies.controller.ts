@@ -21,8 +21,8 @@ import { PermissionGuard } from '@/app/providers/permission.guard';
 import { RequirePermissions } from '@/app/providers/require-permissions.decorator';
 import { CompaniesService } from '@/app/services/companies.service';
 import { renderCompaniesPage } from '@/app/views/companies/companies.page';
-import { Public } from '@/workless/jwt/public.decorator';
-import { resolveLocaleFromRequest } from '@/workless/i18n';
+import { Public } from '@/zolawork/jwt/public.decorator';
+import { resolveLocaleFromRequest } from '@/zolawork/i18n';
 
 @Controller('platform/companies')
 @UseGuards(PermissionGuard)

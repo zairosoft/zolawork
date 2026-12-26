@@ -2,12 +2,12 @@ import { renderMainLayoutView } from '@/app/views/components/layouts/layout';
 
 export function renderHomePage(): string {
   return renderMainLayoutView({
-    title: 'Workless Home',
+    title: 'Zolawork Home',
     content: (
       <div className="mx-auto w-full max-w-5xl">
         <section className="rounded-3xl border border-slate-200/60 bg-white/80 p-8 shadow-xl backdrop-blur-sm">
           <span className="inline-flex rounded-full bg-teal-700/10 px-3 py-1.5 text-xs font-bold uppercase tracking-widest text-teal-800">
-            Workless
+            Zolawork
           </span>
           <h1
             className="mt-5 text-5xl font-extrabold leading-tight tracking-tight text-slate-900"

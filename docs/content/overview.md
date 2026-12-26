@@ -1,6 +1,6 @@
-# Workless Overview
+# Zolawork Overview
 
-Workless is a modular business application platform built with **NestJS** and
+Zolawork is a modular business application platform built with **NestJS** and
 **TypeScript**. It provides a consistent foundation for internal applications:
 authentication, companies, users, permissions, server-rendered pages, database
 migrations, caching, and installable modules all live in one application.
@@ -8,7 +8,7 @@ migrations, caching, and installable modules all live in one application.
 The project is designed for teams that want to add business capabilities without
 rebuilding the surrounding platform for every application.
 
-## What Workless Provides
+## What Zolawork Provides
 
 - **Application platform** — authentication, users, companies, profiles,
   settings, permissions, and shared UI components.
@@ -34,14 +34,14 @@ Nginx
   v
 NestJS application
   |- Platform application     src/app
-  |- Workless core            src/workless
+  |- Zolawork core            src/zolawork
   |- Runtime modules          src/modules
   |- Database                 PostgreSQL
   `- Data cache               Redis (optional)
 ```
 
 `src/app.module.ts` is the application composition root. It loads configuration,
-database access, caching, the platform application, Workless core services, and
+database access, caching, the platform application, Zolawork core services, and
 the runtime modules registered in `src/modules/modules.ts`.
 
 ## Main Directories
@@ -49,7 +49,7 @@ the runtime modules registered in `src/modules/modules.ts`.
 | Directory | Responsibility |
 | --- | --- |
 | `src/app` | Platform controllers, services, entities, policies, views, locales, and company context. |
-| `src/workless` | Module registry, lifecycle services, hooks, events, shared HTTP helpers, and infrastructure ports. |
+| `src/zolawork` | Module registry, lifecycle services, hooks, events, shared HTTP helpers, and infrastructure ports. |
 | `src/modules` | Self-contained runtime modules such as Apps, Dashboard, and Website. |
 | `src/database` | Database configuration, application migrations, migration runner, seeders, and seeder runner. |
 | `src/config` | Environment-backed configuration for database and JWT settings. |
@@ -72,11 +72,11 @@ and `/org/register` are served without that prefix.
 
 ## Modules
 
-Modules extend Workless without putting all business code into `src/app`.
+Modules extend Zolawork without putting all business code into `src/app`.
 Each runtime module can declare metadata in `app.config.json` and may provide
 its own lifecycle logic, migrations, seeders, menus, routes, and views.
 
-Workless discovers the runtime module list from `src/modules/modules.ts`. The
+Zolawork discovers the runtime module list from `src/modules/modules.ts`. The
 module registry tracks installation and lifecycle state, while module guards
 prevent unavailable modules from serving requests.
 
@@ -87,7 +87,7 @@ PostgreSQL is the system of record. Application migrations are registered in
 Use a new timestamped migration for every schema change; do not edit an applied
 migration.
 
-Redis stores cacheable data only. Workless keeps data-cache keys separate from
+Redis stores cacheable data only. Zolawork keeps data-cache keys separate from
 rendered HTML and provides scoped cache helpers for company-owned records.
 Cache reads can fall back to process memory, but production deployments should
 use Redis when shared cache consistency is required.

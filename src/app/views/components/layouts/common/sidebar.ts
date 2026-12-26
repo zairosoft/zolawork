@@ -1,6 +1,6 @@
 import { loadRuntimeModuleConfigs } from '@modules/modules';
-import type { ModuleAppConfig } from '@/workless/module/module-app-config.interface';
-import { isRuntimeModuleEnabled } from '@/workless/registry/module-runtime-state';
+import type { ModuleAppConfig } from '@/zolawork/module/module-app-config.interface';
+import { isRuntimeModuleEnabled } from '@/zolawork/registry/module-runtime-state';
 
 export type SidebarIcon = string;
 
@@ -26,7 +26,7 @@ export type SidebarMenuItem = {
 };
 
 /**
- * Workless application navigation.
+ * Zolawork application navigation.
  * Application navigation is derived from enabled application modules in their manifests.
  */
 const applicationModuleItems: SidebarRailItem[] = loadRuntimeModuleConfigs()

@@ -1,9 +1,9 @@
 import {
   MigrationExecutor,
-  WorklessMigration,
-} from '@/workless/interfaces/migration.interface';
+  ZolaworkMigration,
+} from '@/zolawork/interfaces/migration.interface';
 
-export class CreateModuleRegistryMigration implements WorklessMigration {
+export class CreateModuleRegistryMigration implements ZolaworkMigration {
   readonly name = 'create-module-registry';
   readonly timestamp = 202607120001;
   readonly checksum = 'create-module-registry-v2-snake-case-timestamps';

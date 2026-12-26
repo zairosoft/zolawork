@@ -1,8 +1,8 @@
-# Workless Architecture
+# Zolawork Architecture
 
 ## Overview
 
-Workless is a NestJS 11 modular monolith. A single Nest process hosts application features, the shared Workless runtime, and optional business modules.
+Zolawork is a NestJS 11 modular monolith. A single Nest process hosts application features, the shared Zolawork runtime, and optional business modules.
 
 The application is not split into independently deployed services. All active modules share:
 
@@ -64,7 +64,7 @@ This is not a hydrated React SPA. Do not assume Next.js, client-side React routi
         migration.service.ts
         migration.runner.ts
         seeder.runner.ts
-      workless/
+      zolawork/
         events/
         http/
         infrastructure/
@@ -75,7 +75,7 @@ This is not a hydrated React SPA. Do not assume Next.js, client-side React routi
         registry/
         tenant/
         i18n.ts
-        workless.module.ts
+        zolawork.module.ts
       modules/
         modules.ts
         <module>/
@@ -84,7 +84,7 @@ This is not a hydrated React SPA. Do not assume Next.js, client-side React routi
 Layer responsibilities:
 
 - src/app owns authentication, users, memberships, permissions, notifications, application locales, and shared rendered views.
-- src/workless owns reusable module runtime behavior, lifecycle, registry, hooks, events, tenant context, guards, HTTP helpers, and cache infrastructure.
+- src/zolawork owns reusable module runtime behavior, lifecycle, registry, hooks, events, tenant context, guards, HTTP helpers, and cache infrastructure.
 - src/database owns application migrations, seeders, and operational runners.
 - src/modules owns installable business capabilities.
 - src/config owns environment, JWT, and TypeORM configuration.
@@ -100,7 +100,7 @@ src/app.module.ts composes:
 5. DatabaseModule
 6. CacheModule
 7. the application feature module imported from src/app
-8. WorklessModule
+8. ZolaworkModule
 9. runtime modules returned by src/modules/modules.ts
 
 TenantContextMiddleware is applied to all routes. Throttling, authentication, permissions, module availability, and HTML cache behavior are registered as global guards or interceptors through the owning Nest modules.
@@ -153,9 +153,9 @@ Module-owned contracts belong under:
 
 Create an interface when it represents a real port, domain boundary, reusable type, or exported capability. Do not create empty interfaces merely to mirror every service or entity.
 
-## Workless Runtime
+## Zolawork Runtime
 
-src/workless contains cross-cutting runtime behavior:
+src/zolawork contains cross-cutting runtime behavior:
 
 - events implements the event bus and hook system
 - http implements HTML cache metadata, interceptor behavior, and error rendering
@@ -167,7 +167,7 @@ src/workless contains cross-cutting runtime behavior:
 - tenant owns tenant normalization and request context
 - i18n.ts loads and merges application and module locale JSON
 
-WorklessModule is global and exports the runtime services and injection tokens that consumers need.
+ZolaworkModule is global and exports the runtime services and injection tokens that consumers need.
 
 ## Runtime Module Loading
 
@@ -244,14 +244,14 @@ When sharing a capability, expose the smallest stable contract instead of anothe
 
 Module discovery and lifecycle live under:
 
-- src/workless/module/module.decorator.ts
-- src/workless/module/module.interface.ts
-- src/workless/module/module.explorer.ts
-- src/workless/registry/module-registry.entity.ts
-- src/workless/registry/module.registry.ts
-- src/workless/lifecycle/module.lifecycle.ts
-- src/workless/lifecycle/module-lifecycle.controller.ts
-- src/workless/lifecycle/module-lifecycle.runner.ts
+- src/zolawork/module/module.decorator.ts
+- src/zolawork/module/module.interface.ts
+- src/zolawork/module/module.explorer.ts
+- src/zolawork/registry/module-registry.entity.ts
+- src/zolawork/registry/module.registry.ts
+- src/zolawork/lifecycle/module.lifecycle.ts
+- src/zolawork/lifecycle/module-lifecycle.controller.ts
+- src/zolawork/lifecycle/module-lifecycle.runner.ts
 
 Registry state tracks module identity, version, status, enabled state, dependencies, descriptions, and lifecycle timestamps.
 
@@ -320,7 +320,7 @@ Use events after a state change when listeners should react without controlling 
 
     write -> event -> independent listeners
 
-Hooks and events are provided by src/workless/events and exposed through injection tokens.
+Hooks and events are provided by src/zolawork/events and exposed through injection tokens.
 
 Avoid direct service coupling between business modules.
 
@@ -328,10 +328,10 @@ Avoid direct service coupling between business modules.
 
 Cache implementation:
 
-- src/workless/infrastructure/cache/cache.module.ts
-- src/workless/infrastructure/cache/cache.service.ts
-- src/workless/infrastructure/cache/cache.store.ts
-- src/workless/infrastructure/cache/redis.provider.ts
+- src/zolawork/infrastructure/cache/cache.module.ts
+- src/zolawork/infrastructure/cache/cache.service.ts
+- src/zolawork/infrastructure/cache/cache.store.ts
+- src/zolawork/infrastructure/cache/redis.provider.ts
 
 Behavior:
 
@@ -343,8 +343,8 @@ Cache orchestration belongs in services. Business keys must include tenant scope
 
 HTML response cache behavior is separate:
 
-- src/workless/http/html-cache.decorator.ts
-- src/workless/http/html-cache.interceptor.ts
+- src/zolawork/http/html-cache.decorator.ts
+- src/zolawork/http/html-cache.interceptor.ts
 
 ## Server-Rendered Views
 
@@ -363,7 +363,7 @@ The shared HTML document loads Turbo for navigation enhancement. Introducing cli
 
 ## Localization
 
-Locale loading is implemented in src/workless/i18n.ts.
+Locale loading is implemented in src/zolawork/i18n.ts.
 
 Messages live under:
 

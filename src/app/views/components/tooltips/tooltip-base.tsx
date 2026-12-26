@@ -27,16 +27,16 @@ export function TooltipBase({
 
   const element = cloneElement(child, {
     className: triggerClassName || undefined,
-    'data-workless-tooltip': isText ? String(content) : '',
-    'data-workless-tooltip-template': isText ? undefined : templateId,
-    'data-workless-tooltip-placement': placement,
-    'data-workless-tooltip-tone': tone,
-    'data-workless-tooltip-delay': delay,
-    'data-workless-tooltip-duration': duration,
-    'data-workless-tooltip-cursor': followCursor,
-    'data-workless-tooltip-trigger': Array.isArray(trigger) ? trigger.join(' ') : trigger,
-    'data-workless-tooltip-interactive': interactive || undefined,
-    'data-workless-tooltip-class': contentClassName || undefined,
+    'data-zolawork-tooltip': isText ? String(content) : '',
+    'data-zolawork-tooltip-template': isText ? undefined : templateId,
+    'data-zolawork-tooltip-placement': placement,
+    'data-zolawork-tooltip-tone': tone,
+    'data-zolawork-tooltip-delay': delay,
+    'data-zolawork-tooltip-duration': duration,
+    'data-zolawork-tooltip-cursor': followCursor,
+    'data-zolawork-tooltip-trigger': Array.isArray(trigger) ? trigger.join(' ') : trigger,
+    'data-zolawork-tooltip-interactive': interactive || undefined,
+    'data-zolawork-tooltip-class': contentClassName || undefined,
   });
 
   return isText ? element : (

@@ -5,9 +5,9 @@ import {
   MigrationScope,
   MigrationStatus,
   MigrationPort,
-  WorklessMigration,
-  WorklessMigrationConstructor,
-} from '@/workless/interfaces/migration.interface';
+  ZolaworkMigration,
+  ZolaworkMigrationConstructor,
+} from '@/zolawork/interfaces/migration.interface';
 
 type AppliedMigration = {
   id: string;
@@ -26,13 +26,13 @@ export class MigrationService implements MigrationPort {
 
   constructor(private readonly dataSource: DataSource) {}
 
-  async migratePlatform(migrations: WorklessMigrationConstructor[]): Promise<string[]> {
+  async migratePlatform(migrations: ZolaworkMigrationConstructor[]): Promise<string[]> {
     return this.migrate('platform', null, migrations);
   }
 
   async migrateModule(
     moduleName: string,
-    migrations: WorklessMigrationConstructor[],
+    migrations: ZolaworkMigrationConstructor[],
   ): Promise<string[]> {
     return this.migrate('module', moduleName, migrations);
   }
@@ -40,7 +40,7 @@ export class MigrationService implements MigrationPort {
   async status(
     scope: MigrationScope,
     moduleName: string | null,
-    constructors: WorklessMigrationConstructor[],
+    constructors: ZolaworkMigrationConstructor[],
   ): Promise<MigrationStatus[]> {
     const migrations = this.prepare(constructors);
     const queryRunner = this.dataSource.createQueryRunner();
@@ -63,7 +63,7 @@ export class MigrationService implements MigrationPort {
   async revertLast(
     scope: MigrationScope,
     moduleName: string | null,
-    constructors: WorklessMigrationConstructor[],
+    constructors: ZolaworkMigrationConstructor[],
   ): Promise<string | null> {
     const migrations = this.prepare(constructors);
     const byName = new Map(migrations.map((migration) => [migration.name, migration]));
@@ -93,7 +93,7 @@ export class MigrationService implements MigrationPort {
   private async migrate(
     scope: MigrationScope,
     moduleName: string | null,
-    constructors: WorklessMigrationConstructor[],
+    constructors: ZolaworkMigrationConstructor[],
   ): Promise<string[]> {
     const migrations = this.prepare(constructors);
     const queryRunner = this.dataSource.createQueryRunner();
@@ -136,7 +136,7 @@ export class MigrationService implements MigrationPort {
     }
   }
 
-  private prepare(constructors: WorklessMigrationConstructor[]): WorklessMigration[] {
+  private prepare(constructors: ZolaworkMigrationConstructor[]): ZolaworkMigration[] {
     const migrations = constructors.map((Migration) => new Migration());
     const names = new Set<string>();
     for (const migration of migrations) {
@@ -149,7 +149,7 @@ export class MigrationService implements MigrationPort {
     return migrations.sort((left, right) => left.timestamp - right.timestamp);
   }
 
-  private checksum(migration: WorklessMigration): string {
+  private checksum(migration: ZolaworkMigration): string {
     return createHash('sha256')
       .update(`${migration.name}:${migration.timestamp}:${migration.checksum}`)
       .digest('hex');
@@ -157,7 +157,7 @@ export class MigrationService implements MigrationPort {
 
   private async withOptionalTransaction(
     queryRunner: QueryRunner,
-    migration: WorklessMigration,
+    migration: ZolaworkMigration,
     action: () => Promise<void>,
   ): Promise<void> {
     if (migration.transaction === false) return action();
@@ -205,7 +205,7 @@ export class MigrationService implements MigrationPort {
   }
 
   private lockKey(scope: MigrationScope, moduleName: string | null): string {
-    return `workless:migrations:${scope}:${moduleName ?? 'platform'}`;
+    return `zolawork:migrations:${scope}:${moduleName ?? 'platform'}`;
   }
 
   private async lock(queryRunner: QueryRunner, scope: MigrationScope, moduleName: string | null) {

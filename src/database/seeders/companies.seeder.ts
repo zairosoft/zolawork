@@ -27,7 +27,7 @@ export class CompaniesSeeder implements DatabaseSeeder {
           "updated_at" = now()`,
         [
           '00000000-0000-0000-0000-000000000000',
-          'Workless System',
+          'Zolawork System',
           'system',
           'System company for platform-owned accounts.',
         ],
@@ -44,7 +44,7 @@ export class CompaniesSeeder implements DatabaseSeeder {
         [
           '00000000-0000-0000-0000-000000000000',
           'en',
-          'Workless System',
+          'Zolawork System',
           'System company for platform-owned accounts.',
         ],
       );

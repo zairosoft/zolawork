@@ -1,5 +1,5 @@
 ---
-description: Change Workless PostgreSQL schemas through the repository's custom QueryRunner migration system
+description: Change Zolawork PostgreSQL schemas through the repository's custom QueryRunner migration system
 ---
 
 # Database Migration Workflow
@@ -8,13 +8,13 @@ Use this workflow for table, column, constraint, index, enum, or data migration 
 
 ## System in Use
 
-Workless uses a custom migration layer built on TypeORM `QueryRunner`:
+Zolawork uses a custom migration layer built on TypeORM `QueryRunner`:
 
 - contract: `src/database/migration.interface.ts`
 - execution and history: `src/database/migration.service.ts`
 - database CLI: `src/database/migration.runner.ts`
 - database migration registry: `src/database/migrations/migrations.ts`
-- module lifecycle integration: `src/workless/lifecycle/module.lifecycle.ts`
+- module lifecycle integration: `src/zolawork/lifecycle/module.lifecycle.ts`
 
 Do not use TypeORM migration generation, TypeORM CLI discovery, or `synchronize` as a substitute for this system.
 
@@ -50,10 +50,10 @@ Example:
 202607120002-create-users.migration.ts
 ```
 
-Implement `WorklessMigration`:
+Implement `ZolaworkMigration`:
 
 ```ts
-export class CreateExampleMigration implements WorklessMigration {
+export class CreateExampleMigration implements ZolaworkMigration {
   readonly name = 'create-example';
   readonly timestamp = 202607120003;
   readonly checksum = 'create-example-v1';
@@ -67,7 +67,7 @@ Register the class in `src/database/migrations/migrations.ts`. The service sorts
 
 ## Creating a Module Migration
 
-Place it under `src/modules/<module>/migrations`, implement the same `WorklessMigration` contract, and add it to the module lifecycle decorator:
+Place it under `src/modules/<module>/migrations`, implement the same `ZolaworkMigration` contract, and add it to the module lifecycle decorator:
 
 ```ts
 @SystemModule({

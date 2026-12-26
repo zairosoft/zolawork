@@ -1,5 +1,5 @@
 ---
-description: Design Workless PostgreSQL tables, relationships, constraints, and indexes before implementing custom migrations
+description: Design Zolawork PostgreSQL tables, relationships, constraints, and indexes before implementing custom migrations
 ---
 
 # Database Schema Workflow
@@ -8,11 +8,11 @@ Use this workflow to design or review persistence structures. Deliver schema cha
 
 ## Repository Context
 
-Workless is a NestJS modular monolith using PostgreSQL and TypeORM. Persistence is split between:
+Zolawork is a NestJS modular monolith using PostgreSQL and TypeORM. Persistence is split between:
 
 - application/database-owned tables under `src/database` and `src/app`
 - plugin-owned tables and entities under `src/modules/<module>`
-- shared lifecycle and tenant infrastructure under `src/workless`
+- shared lifecycle and tenant infrastructure under `src/zolawork`
 
 Do not introduce another ORM or rely on TypeORM `synchronize` unless changing the persistence stack is the explicit task.
 

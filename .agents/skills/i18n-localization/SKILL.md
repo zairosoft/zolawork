@@ -1,6 +1,6 @@
 ---
 name: i18n-localization
-description: Maintain Workless application and module locale JSON, server-rendered translation usage, locale resolution, and translation completeness.
+description: Maintain Zolawork application and module locale JSON, server-rendered translation usage, locale resolution, and translation completeness.
 allowed-tools: Read, Glob, Grep
 ---
 
@@ -8,7 +8,7 @@ allowed-tools: Read, Glob, Grep
 
 ## Project Structure
 
-Workless owns locale loading in `src/workless/i18n.ts`; it does not use `react-i18next` or Next.js locale routing.
+Zolawork owns locale loading in `src/zolawork/i18n.ts`; it does not use `react-i18next` or Next.js locale routing.
 
 ```text
 src/app/locales/

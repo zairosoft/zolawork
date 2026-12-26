@@ -1,11 +1,11 @@
 import { Body, Controller, Get, Header, Post, Req, Res } from '@nestjs/common';
 import type { Request, Response } from 'express';
-import { Public } from '@/workless/jwt/public.decorator';
+import { Public } from '@/zolawork/jwt/public.decorator';
 import { AuthService } from '@/app/services/auth.service';
 import { LoginDto } from '@/app/dto/login.dto';
-import { resolveLocaleFromRequest } from '@/workless/i18n';
+import { resolveLocaleFromRequest } from '@/zolawork/i18n';
 import { renderLoginPage } from '@/app/views/auth/login.page';
-import { isRuntimeModuleEnabled } from '@/workless/registry/module-runtime-state';
+import { isRuntimeModuleEnabled } from '@/zolawork/registry/module-runtime-state';
 
 @Controller('auth')
 export class AuthController {

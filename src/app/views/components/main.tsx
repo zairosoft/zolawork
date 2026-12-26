@@ -1,7 +1,7 @@
 import type { PropsWithChildren, ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { createTranslator as createTranslatorHelper, type AppLocale as I18nAppLocale, } from '@/workless/i18n';
-import { finalizeHtmlDocument } from '@/workless/http/html-document';
+import { createTranslator as createTranslatorHelper, type AppLocale as I18nAppLocale, } from '@/zolawork/i18n';
+import { finalizeHtmlDocument } from '@/zolawork/http/html-document';
 import { url as urlHelper } from '@/app/helpers/url';
 
 export { createTranslatorHelper as createTranslator };
@@ -41,7 +41,7 @@ export function Html({
   bodyProps = {},
   children,
 }: HtmlDocumentProps) {
-  const appName = process.env.APP_NAME?.trim() || "Workless";
+  const appName = process.env.APP_NAME?.trim() || "Zolawork";
   const isDevelopment = process.env.NODE_ENV !== "production";
   const viteDevServerUrl = (process.env.VITE_DEV_SERVER_URL ?? "http://localhost:5173")
     .replace(/\/$/, "");

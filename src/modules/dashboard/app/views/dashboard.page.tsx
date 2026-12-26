@@ -140,7 +140,7 @@ export function renderDashboardPage(): string {
             </div>
             <div className="mt-5 grid gap-3 sm:grid-cols-2 xl:grid-cols-1">
               <a href="/api/v1/platform/companies/page" className="rounded-lg border border-slate-200 p-4 transition hover:border-primary/40 hover:bg-primary/5 dark:border-navy-600 dark:hover:bg-primary/10"><p className="text-sm font-medium text-slate-700 dark:text-navy-100">Manage companies</p><p className="mt-1 text-xs text-slate-400 dark:text-navy-400">View workspaces and members</p></a>
-              <a href="/components" className="rounded-lg border border-slate-200 p-4 transition hover:border-primary/40 hover:bg-primary/5 dark:border-navy-600 dark:hover:bg-primary/10"><p className="text-sm font-medium text-slate-700 dark:text-navy-100">Browse components</p><p className="mt-1 text-xs text-slate-400 dark:text-navy-400">Explore the Workless UI kit</p></a>
+              <a href="/components" className="rounded-lg border border-slate-200 p-4 transition hover:border-primary/40 hover:bg-primary/5 dark:border-navy-600 dark:hover:bg-primary/10"><p className="text-sm font-medium text-slate-700 dark:text-navy-100">Browse components</p><p className="mt-1 text-xs text-slate-400 dark:text-navy-400">Explore the Zolawork UI kit</p></a>
             </div>
           </article>
         </section>

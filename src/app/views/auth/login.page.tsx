@@ -93,7 +93,7 @@ export const renderLoginPage = createView<LoginPageOptions>(
                         return;
                       }
 
-                      sessionStorage.setItem('workless_token', data.accessToken);
+                      sessionStorage.setItem('zolawork_token', data.accessToken);
                       window.location.href = '/';
                     } catch (e) {
                       this.showError(messages.networkError || '');
@@ -193,7 +193,7 @@ export const renderLoginPage = createView<LoginPageOptions>(
               <div className="text-center">
                 <img
                   src="/assets/images/logo.png"
-                  alt="Workless"
+                  alt="Zolawork"
                   className="mx-auto object-contain"
                   width="100"
                 />
@@ -369,11 +369,11 @@ export const renderLoginPage = createView<LoginPageOptions>(
                 Powered by &nbsp;
                 <a
                   className="text-primary transition-colors hover:text-primary-focus dark:text-accent-light dark:hover:text-accent"
-                  href="https://www.workless.app"
+                  href="https://www.zolawork.app"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Workless
+                  Zolawork
                 </a>
               </div>
             </div>

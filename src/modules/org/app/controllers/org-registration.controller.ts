@@ -1,7 +1,7 @@
 import { Body, Controller, Post } from '@nestjs/common';
 import { AuthService } from '@/app/services/auth.service';
 import { RegisterDto } from '@/app/dto/register.dto';
-import { Public } from '@/workless/jwt/public.decorator';
+import { Public } from '@/zolawork/jwt/public.decorator';
 
 /** Registration API owned by Org while keeping its existing API URL. */
 @Controller('auth')

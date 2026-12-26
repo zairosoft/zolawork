@@ -1,7 +1,7 @@
 import { Controller, Get, Header, Req, Res } from '@nestjs/common';
 import type { Request, Response } from 'express';
-import { Public } from '@/workless/jwt/public.decorator';
-import { resolveLocaleFromRequest } from '@/workless/i18n';
+import { Public } from '@/zolawork/jwt/public.decorator';
+import { resolveLocaleFromRequest } from '@/zolawork/i18n';
 import { renderForgotPasswordPage } from '@modules/org/app/views/auth/forgot-password.page';
 import { renderRegisterPage } from '@modules/org/app/views/auth/register.page';
 

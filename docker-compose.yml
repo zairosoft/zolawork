@@ -1,11 +1,11 @@
-name: workless
+name: zolawork
 
-x-workless-image: &workless-image
+x-zolawork-image: &zolawork-image
   build:
     context: .
     dockerfile: .docker/node/Dockerfile
     target: production
-  image: ${APP_IMAGE:-workless-app:production}
+  image: ${APP_IMAGE:-zolawork-app:production}
 
 x-container-logging: &container-logging
   driver: local
@@ -15,7 +15,7 @@ x-container-logging: &container-logging
 
 services:
   migrate:
-    <<: *workless-image
+    <<: *zolawork-image
     restart: "no"
     init: true
     logging: *container-logging
@@ -41,12 +41,12 @@ services:
       - backend
 
   app:
-    <<: *workless-image
+    <<: *zolawork-image
     restart: unless-stopped
     init: true
     logging: *container-logging
     environment:
-      APP_NAME: ${APP_NAME:-Workless}
+      APP_NAME: ${APP_NAME:-Zolawork}
       NODE_ENV: production
       PORT: 3000
       URL: ${URL:?Set URL in .env.production}
@@ -71,7 +71,7 @@ services:
       MAIL_PASSWORD: ${MAIL_PASSWORD:-}
       MAIL_ENCRYPTION: ${MAIL_ENCRYPTION:-tls}
       MAIL_FROM_ADDRESS: ${MAIL_FROM_ADDRESS:-}
-      MAIL_FROM_NAME: ${MAIL_FROM_NAME:-Workless}
+      MAIL_FROM_NAME: ${MAIL_FROM_NAME:-Zolawork}
     expose:
       - "3000"
     depends_on:

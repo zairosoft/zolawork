@@ -1,11 +1,11 @@
 ---
 name: modules
-description: "Workless module architecture skill for creating, refactoring, and validating self-contained plugin modules under src/modules with registry, lifecycle, hooks, tenant scope, and cache integration."
+description: "Zolawork module architecture skill for creating, refactoring, and validating self-contained plugin modules under src/modules with registry, lifecycle, hooks, tenant scope, and cache integration."
 ---
 
 # Modules
 
-Use this skill when working on plugin-oriented changes in the Workless NestJS monolith.
+Use this skill when working on plugin-oriented changes in the Zolawork NestJS monolith.
 
 ## Purpose
 
@@ -86,12 +86,12 @@ Important:
 When a module participates in runtime lifecycle management, check and update:
 
 - `src/modules/modules.ts`
-- `src/workless/module/module.decorator.ts`
-- `src/workless/module/module.interface.ts`
-- `src/workless/module/module.explorer.ts`
-- `src/workless/registry/module.registry.ts`
-- `src/workless/lifecycle/module.lifecycle.ts`
-- `src/workless/lifecycle/module-lifecycle.runner.ts`
+- `src/zolawork/module/module.decorator.ts`
+- `src/zolawork/module/module.interface.ts`
+- `src/zolawork/module/module.explorer.ts`
+- `src/zolawork/registry/module.registry.ts`
+- `src/zolawork/lifecycle/module.lifecycle.ts`
+- `src/zolawork/lifecycle/module-lifecycle.runner.ts`
 
 Typical lifecycle responsibilities:
 

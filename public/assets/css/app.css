@@ -158,36 +158,36 @@
 }
 
 @layer components {
-  .workless-main-sidebar {
+  .zolawork-main-sidebar {
     translate: -100% 0;
     transition: translate var(--motion-duration-fast) var(--motion-ease-exit);
   }
 
-  #workless-sidebar-toggle:checked ~ .workless-main-sidebar {
+  #zolawork-sidebar-toggle:checked ~ .zolawork-main-sidebar {
     translate: 0 0;
   }
 
-  .workless-sidebar-panel {
+  .zolawork-sidebar-panel {
     translate: -100% 0;
     box-shadow: 0 3px 10px 0 rgb(48 46 56 / 0.06);
     transition: translate var(--motion-duration-normal) var(--motion-ease-exit) 150ms;
   }
 
-  #workless-sidebar-toggle:checked ~ .workless-sidebar-panel {
+  #zolawork-sidebar-toggle:checked ~ .zolawork-sidebar-panel {
     translate: 0 0;
     transition-timing-function: var(--motion-ease-enter);
   }
 
-  .workless-header {
+  .zolawork-header {
     width: 100%;
     transition: width var(--motion-duration-normal) var(--motion-ease-standard);
   }
 
-  .workless-header-container {
+  .zolawork-header-container {
     transition: padding var(--motion-duration-normal) var(--motion-ease-standard);
   }
 
-  .workless-main-content {
+  .zolawork-main-content {
     transition:
       width var(--motion-duration-normal) var(--motion-ease-exit),
       margin-left var(--motion-duration-normal) var(--motion-ease-exit),
@@ -196,11 +196,11 @@
       padding-right var(--motion-duration-normal) var(--motion-ease-exit);
   }
 
-  .workless-main-container {
+  .zolawork-main-container {
     transition: padding var(--motion-duration-normal) var(--motion-ease-standard);
   }
 
-  .workless-menu-toggle span {
+  .zolawork-menu-toggle span {
     display: block;
     height: 2px;
     width: 1.25rem;
@@ -208,126 +208,126 @@
     transition: all var(--motion-duration-normal) var(--motion-ease-standard);
   }
 
-  .workless-menu-toggle span:nth-child(2) {
+  .zolawork-menu-toggle span:nth-child(2) {
     width: 0.75rem;
   }
 
-  #workless-sidebar-toggle:checked ~ .workless-header .workless-menu-toggle span {
+  #zolawork-sidebar-toggle:checked ~ .zolawork-header .zolawork-menu-toggle span {
     width: 11px;
     margin-left: 0.5rem;
     translate: -0.5rem 0;
   }
 
-  #workless-sidebar-toggle:checked ~ .workless-header .workless-menu-toggle span:first-child {
+  #zolawork-sidebar-toggle:checked ~ .zolawork-header .zolawork-menu-toggle span:first-child {
     rotate: -45deg;
   }
 
-  #workless-sidebar-toggle:checked ~ .workless-header .workless-menu-toggle span:nth-child(2) {
+  #zolawork-sidebar-toggle:checked ~ .zolawork-header .zolawork-menu-toggle span:nth-child(2) {
     display: none;
   }
 
-  #workless-sidebar-toggle:checked ~ .workless-header .workless-menu-toggle span:nth-child(3) {
+  #zolawork-sidebar-toggle:checked ~ .zolawork-header .zolawork-menu-toggle span:nth-child(3) {
     rotate: 45deg;
   }
 
   @media (min-width: 48rem) {
-    .workless-main-sidebar {
+    .zolawork-main-sidebar {
       translate: 0 0;
       z-index: 60;
     }
 
-    .workless-sidebar-panel {
+    .zolawork-sidebar-panel {
       transition-delay: 0ms;
     }
 
-    .workless-header {
+    .zolawork-header {
       width: calc(100% - var(--layout-sidebar-rail-width));
     }
 
-    .workless-main-content {
+    .zolawork-main-content {
       margin-left: var(--layout-sidebar-rail-width);
     }
   }
 
   @media (min-width: 80rem) {
-    .workless-sidebar-panel {
+    .zolawork-sidebar-panel {
       translate: 0 0;
       transition-timing-function: var(--motion-ease-enter);
     }
 
-    #workless-sidebar-toggle:checked ~ .workless-sidebar-panel {
+    #zolawork-sidebar-toggle:checked ~ .zolawork-sidebar-panel {
       translate: -100% 0;
       transition-timing-function: var(--motion-ease-exit);
     }
 
-    .workless-header {
+    .zolawork-header {
       width: calc(100% - var(--layout-sidebar-rail-width) - var(--layout-sidebar-panel-width));
     }
 
-    #workless-sidebar-toggle:checked ~ .workless-header {
+    #zolawork-sidebar-toggle:checked ~ .zolawork-header {
       width: calc(100% - var(--layout-sidebar-rail-width));
     }
 
-    .workless-main-content {
+    .zolawork-main-content {
       margin-left: calc(var(--layout-sidebar-rail-width) + var(--layout-sidebar-panel-width));
       transition-timing-function: var(--motion-ease-enter);
     }
 
-    .workless-header.workless-header--without-panel {
+    .zolawork-header.zolawork-header--without-panel {
       width: calc(100% - var(--layout-sidebar-rail-width));
     }
 
-    .workless-main-content.workless-main-content--without-panel {
+    .zolawork-main-content.zolawork-main-content--without-panel {
       margin-left: var(--layout-sidebar-rail-width);
     }
 
-    #workless-sidebar-toggle:checked ~ .workless-main-content {
+    #zolawork-sidebar-toggle:checked ~ .zolawork-main-content {
       margin-left: var(--layout-sidebar-rail-width);
       transition-timing-function: var(--motion-ease-exit);
     }
 
-    .workless-header-container,
-    .workless-main-container {
+    .zolawork-header-container,
+    .zolawork-main-container {
       padding-inline: 1.5rem;
     }
 
-    #workless-sidebar-toggle:checked ~ .workless-header .workless-header-container,
-    #workless-sidebar-toggle:checked ~ .workless-main-content .workless-main-container {
+    #zolawork-sidebar-toggle:checked ~ .zolawork-header .zolawork-header-container,
+    #zolawork-sidebar-toggle:checked ~ .zolawork-main-content .zolawork-main-container {
       padding-inline: var(--layout-page-gutter);
     }
 
-    #workless-sidebar-toggle:not(:checked) ~ .workless-header .workless-menu-toggle span {
+    #zolawork-sidebar-toggle:not(:checked) ~ .zolawork-header .zolawork-menu-toggle span {
       width: 11px;
       margin-left: 0.5rem;
       translate: -0.5rem 0;
     }
 
-    #workless-sidebar-toggle:not(:checked) ~ .workless-header .workless-menu-toggle span:first-child {
+    #zolawork-sidebar-toggle:not(:checked) ~ .zolawork-header .zolawork-menu-toggle span:first-child {
       rotate: -45deg;
     }
 
-    #workless-sidebar-toggle:not(:checked) ~ .workless-header .workless-menu-toggle span:nth-child(2) {
+    #zolawork-sidebar-toggle:not(:checked) ~ .zolawork-header .zolawork-menu-toggle span:nth-child(2) {
       display: none;
     }
 
-    #workless-sidebar-toggle:not(:checked) ~ .workless-header .workless-menu-toggle span:nth-child(3) {
+    #zolawork-sidebar-toggle:not(:checked) ~ .zolawork-header .zolawork-menu-toggle span:nth-child(3) {
       rotate: 45deg;
     }
 
-    #workless-sidebar-toggle:checked ~ .workless-header .workless-menu-toggle span {
+    #zolawork-sidebar-toggle:checked ~ .zolawork-header .zolawork-menu-toggle span {
       width: 1.25rem;
       margin-left: 0;
       translate: 0 0;
       rotate: 0deg;
     }
 
-    #workless-sidebar-toggle:checked ~ .workless-header .workless-menu-toggle span:nth-child(2) {
+    #zolawork-sidebar-toggle:checked ~ .zolawork-header .zolawork-menu-toggle span:nth-child(2) {
       display: block;
       width: 0.75rem;
     }
 
-    #workless-sidebar-toggle:checked ~ .workless-header .workless-menu-toggle span:first-child,
-    #workless-sidebar-toggle:checked ~ .workless-header .workless-menu-toggle span:nth-child(3) {
+    #zolawork-sidebar-toggle:checked ~ .zolawork-header .zolawork-menu-toggle span:first-child,
+    #zolawork-sidebar-toggle:checked ~ .zolawork-header .zolawork-menu-toggle span:nth-child(3) {
       rotate: 0deg;
     }
   }
@@ -372,9 +372,9 @@
     opacity: 0.75;
   }
 
-  .workless-tooltip {
-    --workless-tooltip-bg: theme(colors.navy.700);
-    background-color: var(--workless-tooltip-bg);
+  .zolawork-tooltip {
+    --zolawork-tooltip-bg: theme(colors.navy.700);
+    background-color: var(--zolawork-tooltip-bg);
     border-radius: 4px;
     box-shadow: 0 8px 18px rgb(15 23 42 / 0.18);
     color: theme(colors.white.DEFAULT);
@@ -386,56 +386,56 @@
     padding: 8px 10px;
     pointer-events: none;
     position: fixed;
-    transition: opacity var(--workless-tooltip-duration, 150ms) ease-out;
+    transition: opacity var(--zolawork-tooltip-duration, 150ms) ease-out;
     visibility: hidden;
     width: max-content;
     z-index: 100;
   }
 
-  .workless-tooltip[data-open="true"] {
+  .zolawork-tooltip[data-open="true"] {
     opacity: 1;
     visibility: visible;
   }
 
-  .workless-tooltip[data-open="closing"] {
+  .zolawork-tooltip[data-open="closing"] {
     opacity: 0;
     visibility: visible;
   }
 
-  .workless-tooltip[data-interactive="true"] {
+  .zolawork-tooltip[data-interactive="true"] {
     pointer-events: auto;
   }
 
-  .workless-tooltip[data-tone="light"] {
-    --workless-tooltip-bg: theme(colors.white.DEFAULT);
+  .zolawork-tooltip[data-tone="light"] {
+    --zolawork-tooltip-bg: theme(colors.white.DEFAULT);
     border: 1px solid var(--border);
     color: var(--default-700);
   }
 
-  .workless-tooltip[data-tone="primary"] { --workless-tooltip-bg: var(--primary); }
-  .workless-tooltip[data-tone="secondary"] { --workless-tooltip-bg: theme(colors.secondary.DEFAULT); }
-  .workless-tooltip[data-tone="info"] { --workless-tooltip-bg: theme(colors.info.DEFAULT); }
-  .workless-tooltip[data-tone="success"] { --workless-tooltip-bg: theme(colors.success.DEFAULT); }
-  .workless-tooltip[data-tone="warning"] { --workless-tooltip-bg: theme(colors.warning.DEFAULT); }
-  .workless-tooltip[data-tone="danger"] { --workless-tooltip-bg: theme(colors.danger.DEFAULT); }
+  .zolawork-tooltip[data-tone="primary"] { --zolawork-tooltip-bg: var(--primary); }
+  .zolawork-tooltip[data-tone="secondary"] { --zolawork-tooltip-bg: theme(colors.secondary.DEFAULT); }
+  .zolawork-tooltip[data-tone="info"] { --zolawork-tooltip-bg: theme(colors.info.DEFAULT); }
+  .zolawork-tooltip[data-tone="success"] { --zolawork-tooltip-bg: theme(colors.success.DEFAULT); }
+  .zolawork-tooltip[data-tone="warning"] { --zolawork-tooltip-bg: theme(colors.warning.DEFAULT); }
+  .zolawork-tooltip[data-tone="danger"] { --zolawork-tooltip-bg: theme(colors.danger.DEFAULT); }
 
-  html.dark .workless-tooltip[data-tone="default"] {
-    --workless-tooltip-bg: theme(colors.navy.50);
+  html.dark .zolawork-tooltip[data-tone="default"] {
+    --zolawork-tooltip-bg: theme(colors.navy.50);
     color: theme(colors.navy.900);
   }
 
-  html.dark .workless-tooltip[data-tone="light"] {
-    --workless-tooltip-bg: theme(colors.navy.700);
+  html.dark .zolawork-tooltip[data-tone="light"] {
+    --zolawork-tooltip-bg: theme(colors.navy.700);
     border-color: theme(colors.navy.500);
     color: theme(colors.navy.50);
   }
 
-  html.dark .workless-tooltip[data-tone="primary"] {
-    --workless-tooltip-bg: theme(colors.accent.DEFAULT);
+  html.dark .zolawork-tooltip[data-tone="primary"] {
+    --zolawork-tooltip-bg: theme(colors.accent.DEFAULT);
   }
 
-  .workless-tooltip::after {
-    background-color: var(--workless-tooltip-bg);
+  .zolawork-tooltip::after {
+    background-color: var(--zolawork-tooltip-bg);
     content: "";
     height: 0.625rem;
     position: absolute;
@@ -443,24 +443,24 @@
     width: 0.625rem;
   }
 
-  .workless-tooltip[data-placement^="top"]::after {
+  .zolawork-tooltip[data-placement^="top"]::after {
     bottom: -0.3125rem;
-    left: calc(var(--workless-tooltip-arrow-x, 50%) - 0.3125rem);
+    left: calc(var(--zolawork-tooltip-arrow-x, 50%) - 0.3125rem);
   }
 
-  .workless-tooltip[data-placement^="bottom"]::after {
-    left: calc(var(--workless-tooltip-arrow-x, 50%) - 0.3125rem);
+  .zolawork-tooltip[data-placement^="bottom"]::after {
+    left: calc(var(--zolawork-tooltip-arrow-x, 50%) - 0.3125rem);
     top: -0.3125rem;
   }
 
-  .workless-tooltip[data-placement^="right"]::after {
+  .zolawork-tooltip[data-placement^="right"]::after {
     left: -0.3125rem;
-    top: calc(var(--workless-tooltip-arrow-y, 50%) - 0.3125rem);
+    top: calc(var(--zolawork-tooltip-arrow-y, 50%) - 0.3125rem);
   }
 
-  .workless-tooltip[data-placement^="left"]::after {
+  .zolawork-tooltip[data-placement^="left"]::after {
     right: -0.3125rem;
-    top: calc(var(--workless-tooltip-arrow-y, 50%) - 0.3125rem);
+    top: calc(var(--zolawork-tooltip-arrow-y, 50%) - 0.3125rem);
   }
 
   .form-input,

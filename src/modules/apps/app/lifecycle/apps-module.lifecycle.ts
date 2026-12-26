@@ -1,10 +1,10 @@
 import { Injectable } from '@nestjs/common';
 import appConfig from '@modules/apps/module.manifest.json';
-import { SystemModule } from '@/workless/module/module.decorator';
+import { SystemModule } from '@/zolawork/module/module.decorator';
 import {
   ModuleLifecycleContext,
   SystemModuleLifecycle,
-} from '@/workless/module/module.interface';
+} from '@/zolawork/module/module.interface';
 
 @SystemModule({
   name: 'apps',

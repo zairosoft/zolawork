@@ -9,8 +9,8 @@ export function Footer({
 }: FooterProps) {
   return (
     <footer className="shrink-0 border-t border-slate-150 bg-white dark:border-navy-700 dark:bg-navy-800">
-      <div className="workless-main-container flex h-[64px] w-full items-center justify-between px-[var(--layout-page-gutter)] text-sm font-medium text-slate-500 dark:text-navy-300">
-        <p>Workless © {year}</p>
+      <div className="zolawork-main-container flex h-[64px] w-full items-center justify-between px-[var(--layout-page-gutter)] text-sm font-medium text-slate-500 dark:text-navy-300">
+        <p>Zolawork © {year}</p>
         <p>เวอร์ชัน {version}</p>
       </div>
     </footer>

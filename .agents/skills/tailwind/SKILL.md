@@ -1,6 +1,6 @@
 ---
 name: tailwind-patterns
-description: Apply Tailwind CSS v4 patterns to Workless server-rendered TSX views and its current CSS, CLI, and Vite build paths.
+description: Apply Tailwind CSS v4 patterns to Zolawork server-rendered TSX views and its current CSS, CLI, and Vite build paths.
 allowed-tools: Read, Write, Edit, Glob, Grep
 ---
 
@@ -8,9 +8,9 @@ allowed-tools: Read, Write, Edit, Glob, Grep
 
 > Modern utility-first CSS with CSS-native configuration.
 
-## Workless Project Structure
+## Zolawork Project Structure
 
-Workless currently uses a Tailwind v4 hybrid setup:
+Zolawork currently uses a Tailwind v4 hybrid setup:
 
 - source entry: `public/assets/css/app.css`
 - development: Vite serves `app.css` with HMR while Nest serves the SSR application
@@ -33,7 +33,7 @@ for production assets before compiling the Nest application with TypeScript.
 
 | v3 (Legacy) | v4 (Current) |
 |-------------|--------------|
-| JavaScript-first config | CSS-first config; Workless still loads `tailwind.config.js` through `@config` |
+| JavaScript-first config | CSS-first config; Zolawork still loads `tailwind.config.js` through `@config` |
 | PostCSS plugin | Oxide engine (10x faster) |
 | JIT mode | Native, always-on |
 | Plugin system | CSS-native features |
@@ -253,7 +253,7 @@ for production assets before compiling the Nest application with TypeScript.
 
 | Method | Use When |
 |--------|----------|
-| **Server-rendered TSX helper** | Repeated Workless view markup |
+| **Server-rendered TSX helper** | Repeated Zolawork view markup |
 | **@apply in CSS** | Static, no JS needed |
 | **Design tokens** | Reusable values |
 

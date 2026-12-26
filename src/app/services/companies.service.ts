@@ -13,7 +13,7 @@ import {
   UpdateCompanyInput,
 } from '@/app/interfaces/company.interface';
 import { CompaniesPolicy } from '@/app/providers/companies.policy';
-import { CACHE_PORT, CachePort } from '@/workless/infrastructure/cache/cache.interface';
+import { CACHE_PORT, CachePort } from '@/zolawork/infrastructure/cache/cache.interface';
 
 type CachedCompanyRecord = Omit<CompanyRecord, 'createdAt' | 'updatedAt' | 'deletedAt'> & {
   createdAt: string;

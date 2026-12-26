@@ -7,7 +7,7 @@ export function renderCompaniesPage(): string {
       const state = { companies: [], page: 1, limit: 20, total: 0, search: '' };
 
       function token() {
-        return sessionStorage.getItem('workless_token');
+        return sessionStorage.getItem('zolawork_token');
       }
 
       function showMessage(message, isError) {
@@ -38,7 +38,7 @@ export function renderCompaniesPage(): string {
         const payload = await response.json().catch(() => ({}));
 
         if (response.status === 401) {
-          sessionStorage.removeItem('workless_token');
+          sessionStorage.removeItem('zolawork_token');
           window.location.href = '/auth/login';
           throw new Error('Your session has expired.');
         }

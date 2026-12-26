@@ -1,5 +1,5 @@
 ---
-description: Summarize current Workless project status from the real repository state
+description: Summarize current Zolawork project status from the real repository state
 ---
 
 # Status
@@ -14,7 +14,7 @@ Use this workflow to summarize current repository status without inventing produ
 4. verification status
 5. blocked items such as missing dependencies or services
 
-## Workless Reality
+## Zolawork Reality
 
 When reporting status, prefer facts such as:
 

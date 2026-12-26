@@ -1,5 +1,5 @@
 ---
-description: Create a new feature area in the existing Workless repository
+description: Create a new feature area in the existing Zolawork repository
 ---
 
 # Create
@@ -8,7 +8,7 @@ Use this workflow when the user wants something new added to this repo.
 
 ## Guardrails
 
-- create within the existing Workless architecture
+- create within the existing Zolawork architecture
 - do not assume greenfield app creation
 - decide first whether the work belongs in platform, core, or modules
 

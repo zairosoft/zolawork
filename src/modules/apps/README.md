@@ -1,3 +1,3 @@
 # Apps
 
-Generated Workless module.
+Generated Zolawork module.

@@ -5,7 +5,7 @@ import {
   CacheQuery,
   CacheScope,
   ScopedCacheService,
-} from '@/workless/infrastructure/cache/scoped-cache.service';
+} from '@/zolawork/infrastructure/cache/scoped-cache.service';
 
 @Injectable()
 export class CompanyCacheService {

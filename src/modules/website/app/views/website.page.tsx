@@ -1,5 +1,5 @@
 import appConfig from '@modules/website/module.manifest.json';
-import type { ModuleSubMenuConfig } from '@/workless/module/module-app-config.interface';
+import type { ModuleSubMenuConfig } from '@/zolawork/module/module-app-config.interface';
 import { renderMainLayoutView } from '@/app/views/components/layouts/layout';
 
 export function renderWebsitePage(activeItem: ModuleSubMenuConfig): string {

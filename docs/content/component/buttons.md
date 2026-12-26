@@ -2,7 +2,7 @@
 
 Use `Button` for actions that submit a form, save changes, cancel an action, or
 perform a destructive operation. It renders a native `<button>` and uses the
-shared Workless button shape, spacing, dark-mode styles, and disabled state.
+shared Zolawork button shape, spacing, dark-mode styles, and disabled state.
 
 ```tsx
 import { Button } from '@/app/views/components/buttons/button';

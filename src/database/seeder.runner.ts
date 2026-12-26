@@ -3,11 +3,11 @@ import { randomBytes } from 'node:crypto';
 import { NestFactory } from '@nestjs/core';
 import { DataSource } from 'typeorm';
 import { AppModule } from '@/app.module';
-import { ModuleLifecycleService } from '@/workless/lifecycle/module.lifecycle';
+import { ModuleLifecycleService } from '@/zolawork/lifecycle/module.lifecycle';
 import {
   MODULE_REGISTRY_PORT,
   ModuleRegistryPort,
-} from '@/workless/registry/module-registry.interface';
+} from '@/zolawork/registry/module-registry.interface';
 import { databaseSeeders } from '@/database/seeders/seeders';
 
 async function runSeeders() {

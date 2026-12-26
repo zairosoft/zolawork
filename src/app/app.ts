@@ -5,7 +5,7 @@ import { ConfigService } from '@nestjs/config';
 import { JwtModule } from '@nestjs/jwt';
 import { PassportModule } from '@nestjs/passport';
 import { TypeOrmModule } from '@nestjs/typeorm';
-import { JwtAuthGuard } from '@/workless/jwt/jwt-auth.guard';
+import { JwtAuthGuard } from '@/zolawork/jwt/jwt-auth.guard';
 import { resolveJwtSecret } from '@/config/jwt.config';
 import { JwtStrategy } from '@/app/providers/jwt.strategy';
 import { AuthController } from '@/app/controllers/auth.controller';

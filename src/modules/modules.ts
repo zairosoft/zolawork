@@ -1,5 +1,5 @@
 import { Logger, Type } from '@nestjs/common';
-import type { ModuleAppConfig } from '@/workless/module/module-app-config.interface';
+import type { ModuleAppConfig } from '@/zolawork/module/module-app-config.interface';
 
 type RuntimeModuleSpec = {
   name: string;

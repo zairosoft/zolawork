@@ -198,7 +198,7 @@ export function renderComponentShowcasePage(): string {
             <ShowcaseCard title="Outlined Button" description="Transparent buttons that fill with their color on hover or keyboard focus.">
               {buttonTones.map(({ label, tone }) => <ButtonOutlined key={tone} tone={tone}>{label}</ButtonOutlined>)}
             </ShowcaseCard>
-            <ShowcaseCard title="Soft Color Button" description="Low-emphasis colored actions using the Workless theme tokens.">
+            <ShowcaseCard title="Soft Color Button" description="Low-emphasis colored actions using the Zolawork theme tokens.">
               {coloredButtonTones.map(({ label, tone }) => <ButtonSoft key={tone} tone={tone}>{label}</ButtonSoft>)}
             </ShowcaseCard>
             <ShowcaseCard title="Bordered Button" description="Soft buttons with a subtle matching border for clearer separation.">
@@ -318,7 +318,7 @@ export function renderComponentShowcasePage(): string {
                     <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-sm font-semibold text-primary">ZS</span>
                     <span className="block">
                       <span className="block font-semibold text-slate-700 dark:text-navy-100">Zairosoft</span>
-                      <span className="mt-0.5 block text-xs font-normal text-slate-500 dark:text-navy-300">Workless maintainer</span>
+                      <span className="mt-0.5 block text-xs font-normal text-slate-500 dark:text-navy-300">Zolawork maintainer</span>
                     </span>
                   </div>
                 )}

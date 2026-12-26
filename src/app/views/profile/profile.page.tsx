@@ -20,7 +20,7 @@ const inputClass =
 
 const profileScript = `
   (() => {
-    const storageKey = 'workless_profile';
+    const storageKey = 'zolawork_profile';
 
     const initializeProfile = () => {
       const form = document.querySelector('[data-profile-form]');
@@ -52,7 +52,7 @@ const profileScript = `
       let avatar = typeof profile.avatar === 'string' ? profile.avatar : '';
 
       const initials = (name) => {
-        const parts = String(name || 'Workless').trim().split(/\\s+/).filter(Boolean);
+        const parts = String(name || 'Zolawork').trim().split(/\\s+/).filter(Boolean);
         return parts.slice(0, 2).map((part) => part.charAt(0)).join('').toUpperCase() || 'WL';
       };
 

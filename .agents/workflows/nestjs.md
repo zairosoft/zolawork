@@ -1,10 +1,10 @@
 ---
-description: Work on the existing Workless NestJS monolith, not a generic starter app
+description: Work on the existing Zolawork NestJS monolith, not a generic starter app
 ---
 
 # NestJS Workflow
 
-Use this workflow when the task is NestJS-specific inside Workless.
+Use this workflow when the task is NestJS-specific inside Zolawork.
 
 ## Guardrails
 

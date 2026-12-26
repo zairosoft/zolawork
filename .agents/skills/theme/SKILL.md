@@ -1,15 +1,15 @@
 ---
 name: theme-factory
-description: Build or adapt themes for Workless server-rendered React TSX views and the active Tailwind/Vite asset pipeline.
+description: Build or adapt themes for Zolawork server-rendered React TSX views and the active Tailwind/Vite asset pipeline.
 ---
 
 # Theme Factory
 
-Use this skill when UI or theme work must fit the current Workless stack.
+Use this skill when UI or theme work must fit the current Zolawork stack.
 
 ## Project Reality
 
-Workless uses React TSX as a server-rendered view layer through `react-dom/server`. It is not a hydrated SPA.
+Zolawork uses React TSX as a server-rendered view layer through `react-dom/server`. It is not a hydrated SPA.
 
 Current frontend assumptions:
 
@@ -27,11 +27,11 @@ Active asset paths:
 
 ## Use This Skill For
 
-- adapting HTML/theme snippets into Workless-compatible pages
+- adapting HTML/theme snippets into Zolawork-compatible pages
 - shaping dashboard or admin-style views
 - deciding what belongs in module `views/`, `src/app/views/components`, or generated assets
 - keeping visual work aligned with Tailwind + Vite in this repo
-- cleaning up template-heavy UI into reusable Workless-friendly structure
+- cleaning up template-heavy UI into reusable Zolawork-friendly structure
 
 ## Do Not Assume
 
@@ -52,7 +52,7 @@ Before editing UI/theme files, inspect:
 5. `public/assets/css/app.css`
 6. `tailwind.config.js`
 
-## Workless Placement Rules
+## Zolawork Placement Rules
 
 Use these destinations consistently:
 
@@ -72,7 +72,7 @@ Do not edit `public/assets/css/tailwindcss.css` unless the user explicitly asks 
 When adapting an external theme:
 
 1. Identify whether the source is static HTML, CSS, or component code.
-2. Strip framework-specific assumptions that do not exist in Workless.
+2. Strip framework-specific assumptions that do not exist in Zolawork.
 3. Preserve only the visual language, layout ideas, spacing system, and useful patterns.
 4. Rebuild the output into:
    - Tailwind classes in source files, or
